@@ -1,0 +1,631 @@
+@font-face {
+  font-family: "Gloria Hallelujah";
+  src: url("./fonte/GloriaHallelujah-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  @font-face {
+    font-family: "Instrument Sans";
+    src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf")
+      format("truetype");
+    font-weight: normal;
+    font-style: italic;
+  }
+}
+html,
+body {
+  overflow-x: hidden;
+}
+
+/*************** .Menu******************/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffc97d;
+  color: #1c1c1c;
+  padding: 1.2rem 4rem;
+  font-family: "Inter", sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  font-family: "Gloria Hallelujah", cursive;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #1c1c1c;
+  user-select: none;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 128px;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: #1c1c1c;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+  transition: all 0.25s ease;
+  margin-left: 80px;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #1c1c1c;
+  transition: width 0.25s ease;
+}
+.nav-links a:hover::after {
+  width: 100%;
+}
+/*************** .Menu done ******************/
+
+.nav-links a:hover {
+  color: #000;
+  transform: translateY(-2px);
+}
+
+/*************** .gradient ******************/
+
+/*************** .gradient slut ******************/
+.grid_1-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 0; /* luft udenfor boksen */
+  margin-top: -35px;
+}
+.grid_1-1 img {
+  width: 90%;
+  max-width: 275px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 20px;
+}
+.boks {
+  display: flex; /* Læg billederne vandret */
+  justify-content: center; /* Centrer dem i boksen */
+  gap: 48px; /* Luft mellem billeder */
+  background-color: #ffc97d; /* Varm gul boks */
+  border-radius: 20px; /* Runde hjørner */
+  padding: 40px 0; /* Luft top og bund */
+  width: 75%; /* Boksens bredde */
+  height: 10%;
+  margin: 0 auto; /* Centrer hele boksen */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Blød skygge */
+}
+.boks img {
+  width: 90%;
+  max-width: 255px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 20px;
+}
+.mbversionimg {
+  display: none;
+}
+.overskrift {
+  font-family: "Gloria Hallelujah";
+  src: url("./fonte/GloriaHallelujah-Regular.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+  font-size: 32px;
+  text-align: center;
+  padding-top: 40px;
+  padding-bottom: 5px;
+  letter-spacing: 2px;
+}
+h2 {
+  font-family: "Instrument Sans";
+  src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+}
+p {
+  font-family: "Instrument Sans";
+  src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+}
+/*************** .grid_1-1 ******************/
+
+@media (max-width: 768px) {
+  .grid_1-1 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .grid_1-1 img {
+    width: 90%;
+    max-width: 275px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+  }
+  .boks {
+    display: none;
+  }
+  .boks img {
+    width: 90%;
+    max-width: 255px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+  }
+  .mbversionimg {
+    display: block;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    max-width: 455px;
+  }
+
+  h2 {
+    font-family: "Instrument Sans";
+    src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+  }
+  p {
+    font-family: "Instrument Sans";
+    src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+  }
+}
+/*************** .grid_1-1 ******************/
+
+/*************** .grid_2-1 ******************/
+.grid_2-1 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 128px;
+  justify-items: center;
+  align-items: start;
+}
+.grid_2-1 img {
+  padding-top: 64px;
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  object-fit: cover;
+}
+.grid_2-1_text {
+  padding-top: 32px;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 30ch;
+}
+@media (min-width: 768px) {
+  .grid_2-1 {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+/*************** .grid_3-1 ******************/
+.grid_3-1 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  .grid_3-1 {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+/*************** .mereinfo-barer ******************/
+.knap {
+  background-color: #f7b863;
+  color: #000;
+  border: none;
+  border-radius: 9999px;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.knap:hover {
+  background-color: #f7b863;
+  transform: scale(1.02);
+}
+
+.knap:active {
+  transform: scale(0.98);
+}
+/*************** .eventsogNYHEDER ******************/
+.h1EVENTS {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: -10px;
+  font-family: "Instrument Sans";
+  src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+}
+.h2EVENTS {
+  text-align: center;
+  font-size: 22px;
+  font-family: "Instrument Sans";
+  src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+}
+.bartender25 {
+  width: 250px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-right: 0;
+  margin-bottom: 0;
+}
+
+.bartender25 img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+.event-container {
+  max-width: 600px;
+  margin: 0 auto;
+  margin-top: 40px;
+}
+.eventsognyheder {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.eventinfo {
+  font-size: 15px;
+  margin-left: 0;
+  padding-bottom: 0px;
+  margin-top: 20px;
+  font-family: "Instrument Sans";
+  src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+}
+.infoP {
+  max-width: 800px;
+  margin: 0;
+  padding-left: 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #1c1c1c;
+  text-align: justify;
+  font-family: "Instrument Sans";
+  src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+}
+.eventinfo ul {
+  margin-top: 0;
+  padding-left: 35px;
+  line-height: 2;
+}
+.action-btn1 {
+  display: inline-block;
+  margin-top: -10px;
+  background-color: #f9b64d;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+@media (max-width: 768px) {
+  /* Gør kun noget i mobilvisning */
+  .event-container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  .event-container > div:has(> .action-btn1) {
+    display: contents;
+  }
+  /* Sørg for rækkefølgen: billede → tekst → knap → liste */
+  .bartender25 {
+    order: 1;
+  }
+
+  .infoP {
+    order: 2;
+    max-width: 600px;
+    width: 100%;
+    font-family: "Instrument Sans";
+    src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+  }
+
+  .action-btn1 {
+    display: inline-block;
+    margin-top: -10px;
+    background-color: #f9b64d;
+    color: white;
+    text-decoration: none;
+    font-weight: lighter;
+    font-size: 16px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+    order: 3;
+    align-self: flex-start;
+  }
+  .eventinfo {
+    order: 4;
+    padding-left: 0;
+    text-align: center;
+    align-self: flex-start;
+  }
+
+  .eventinfo ul {
+    list-style: block;
+    padding-left: 0;
+  }
+
+  .eventsognyheder {
+    display: contents;
+  }
+  .eventinfo li {
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
+    line-height: 1.8;
+    font-family: "Instrument Sans";
+    src: url("./fonte/InstrumentSans-Italic-VariableFont_wdth,wght.ttf");
+  }
+}
+
+/*************** .eventsogNYHEDER ******************/
+
+/*************** .guide og inspiration ******************/
+body {
+  background: #ffffff;
+  color: #000000;
+  font-family: Inter, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/* Main Layout Container */
+.layout {
+  display: grid;
+  grid-template-columns: 45% 1fr;
+  align-items: stretch;
+  gap: 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  transform: scale(0.63);
+  transform-origin: top center;
+  padding-top: 32px;
+  width: 100%;
+  transform: scale(0.6);
+  margin-bottom: -110px;
+  height: 100vh;
+}
+body {
+  background: linear-gradient(
+    180deg,
+    /* Retning (0-360deg) */ #ffffff 0%,
+    /* Første farve + position */ #ffc97d 50%,
+    /* Anden farve + position */ #ffffff 100% /* Tredje farve + position */
+  );
+}
+
+/* Left Column - Hero Image */
+.hero-column {
+  display: flex;
+  align-items: stretch;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+}
+
+.text-column {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-family: "Instrument Sans";
+}
+
+.main-heading {
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+  font-family: "Instrument Sans";
+}
+
+.intro-paragraph {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 2rem 0;
+  font-family: "Instrument Sans";
+}
+
+.recommendations {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.recommendation-section {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.section-image img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+}
+
+.section-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 200;
+  margin-bottom: 0.5rem;
+  margin-top: 0;
+  max-width: 90%;
+  font-family: "Instrument Sans";
+}
+
+.section-text {
+  font-size: 17px;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+  margin-top: 0;
+  flex: 1;
+}
+
+.section-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-end;
+  margin-top: auto;
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  background: #fdbf5a;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 100px;
+  line-height: 1.2;
+}
+
+.action-btn:hover {
+  background: #f5b142;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.action-btn:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 60px;
+    max-width: 100%;
+    transform: scale(0.9);
+    transform-origin: top left;
+  }
+
+  .hero-column {
+    order: 1;
+    display: none;
+  }
+  .hero-image {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+    margin: 0 auto;
+    display: none;
+  }
+  .text-column {
+    width: 100%;
+    margin-top: 0;
+    margin-bottom: -254px;
+  }
+  .section-text {
+    margin-bottom: 1.5rem;
+  }
+  .intro-paragraph {
+    display: block;
+    padding: 0;
+    margin-bottom: 2rem;
+  }
+  .main-heading {
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 32px;
+  }
+  .recommendations {
+    margin-top: 0;
+  }
+
+  .recommendation-section {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .section-image img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+  }
+  .section-content {
+    height: auto;
+  }
+
+  .section-actions {
+    flex-wrap: wrap;
+  }
+}
+/*************** .guide og inspiration ******************/
+.menu-toggle {
+  display: none;
+  background: #fff;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #ffc97d;
+    position: absolute;
+    top: 70px; /* under navbaren */
+    right: 0;
+    width: 100%;
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links a {
+    padding: 1rem 0;
+    font-size: 1.2rem;
+  }
+}
